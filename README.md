@@ -6,7 +6,7 @@
 
 ## 按主题阅读
 
-已收录 1707 篇。每个主题按来源分组，同一来源的文章按首发日期倒序排列，日期不详的放在最后。
+已收录 1729 篇。每个主题按来源分组，同一来源的文章按首发日期倒序排列，日期不详的放在最后。
 
 点击标题直接阅读，有公开中文版时优先打开中文。「已有中文全文（本库未公开）」表示已核对存档译文，标题仍指向原文；「仅原文」表示当前只收录了原文。
 
@@ -287,6 +287,10 @@
 - [DSpark：置信度调度投机解码与半自回归生成](<https://arxiv.org/abs/2607.05147>) · 2026-07-06 · 已有中文全文（本库未公开）
 - [DeepSeek-V3 洞察：扩展挑战与 AI 硬件架构思考](<https://arxiv.org/abs/2505.09343>) · 2025-05-14 · 已有中文全文（本库未公开）
 
+**ELEJOAI**
+
+- [Wren-Translate：在设备端运行的 70 语种翻译模型](<https://huggingface.co/blog/ELEJOAI/wren-translate-70-language-on-device-translation-b>) · 2026-12-16 · 仅原文
+
 **Eve Yu**
 
 - [什么因素让智能体合成数据更有效](<https://huggingface.co/blog/eveyuyi/what-makes-agentic-synthetic-data-effective>) · 2026-12-18 · 仅原文
@@ -522,6 +526,10 @@
 - [以推理速度交付](<https://steipete.me/posts/2025/shipping-at-inference-speed>) · 2025-12-28 · 已有中文全文（本库未公开）
 - [直接跟它说：Agent 工程的务实之道](<https://steipete.me/posts/just-talk-to-it>) · 2025-10-14 · 已有中文全文（本库未公开）
 
+**Polygl0t**
+
+- [Tucano 3：面向葡萄牙语的开源大模型系列](<https://huggingface.co/blog/Polygl0t/tucano3>) · 2026-12-16 · 仅原文
+
 **Prabhat**
 
 - [作者实验用更紧凑的天城文字符编码减少字节开销](<https://huggingface.co/blog/prabhatkr/devanagari-one-octet-per-letter>) · 2026-12-18 · 仅原文
@@ -614,6 +622,7 @@
 
 **VIDRAFT_LAB**
 
+- [用 CPU 预训练语言模型：EGNIUM 无反向传播挑战](<https://huggingface.co/blog/FINAL-Bench/backpropagation-free-challenge-pretrain-an-llm-on>) · 2026-12-26 · 仅原文
 - [ColdWeight 在外部事实库上测试模型问答](<https://huggingface.co/blog/SeaWolf-AI/stop-baking-facts-into-weights-coldweight-takes-a>) · 2026-12-05 · 仅原文
 
 **Xijie Gong**
@@ -837,6 +846,11 @@
 
 - [在 Dell Enterprise Hub 中组合 Nemotron Decision 和 Inkling 2 Mini](<https://huggingface.co/blog/balaatdell/nemotron-decision-inkling-2-mini-with-deh>) · 2026-12-18 · 仅原文
 
+**EcoHash AI**
+
+- [用自定义训练任务教模型遵守工单分派规则](<https://huggingface.co/blog/ecohash-ai/custom-training-job-step-by-step>) · 2026-12-16 · 仅原文
+- [用强化学习训练处理退款任务的智能体](<https://huggingface.co/blog/ecohash-ai/rl-training-for-your-agent>) · 2026-12-15 · 仅原文
+
 **GitHub**
 
 - [GitHub 让内部数据分析智能体在请求间持续学习](<https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/>) · 2026-12-22 · 仅原文
@@ -997,6 +1011,10 @@
 - [通过 NuGet 包分发智能体技能](<https://devblogs.microsoft.com/dotnet/delivering-skills-in-nuget-packages/>) · 2026-11-03 · 仅原文
 - [Microsoft Copilot Harness 进入 Foundry Agent Service](<https://devblogs.microsoft.com/foundry/microsoft-copilot-harness-in-foundry/>) · 2026-10-28 · 仅原文
 
+**Myned AI**
+
+- [Voice Pipes：用 Rust 构建轻量实时语音智能体](<https://huggingface.co/blog/myned-ai/voice-pipes-lightweight-real-time-voice-agents>) · 2026-12-16 · 仅原文
+
 **NVIDIA**
 
 - [在 Isaac Sim 和 Jetson Orin Nano 中实现 Microduck 的智能体控制](<https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck>) · 2026-12-21 · 仅原文
@@ -1060,6 +1078,7 @@
 
 **Prabhat**
 
+- [AI 智能体如何把用户输入安全地传给 SQL](<https://huggingface.co/blog/prabhatkr/bound-parameters-for-llm-sql>) · 2026-12-26 · 仅原文
 - [在一个事务中存放智能体的记录、向量、图和文本记忆](<https://huggingface.co/blog/prabhatkr/unified-engine-for-ai-agents>) · 2026-12-21 · 仅原文
 - [把波你尼音素规则表做成智能体可调用的确定性工具](<https://huggingface.co/blog/prabhatkr/maheshvara-sutras-as-data>) · 2026-12-20 · 仅原文
 
@@ -1069,6 +1088,7 @@
 
 **Qwen**
 
+- [Qwen Code v0.32.0 改从安装目录运行技能](<https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0>) · 2026-12-26 · 仅原文
 - [Qwen Code v0.31.1 支持托管通道和 ACP 会话中的 MCP 事件](<https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1>) · 2026-12-24 · 仅原文
 - [Qwen Code v0.31.0 扩展托管智能体与会话搜索能力](<https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0>) · 2026-12-22 · 仅原文
 
@@ -1116,6 +1136,14 @@
 **Thinking Machines Lab**
 
 - [Tinker 一年：把领域经验转成定制模型](<https://thinkingmachines.ai/news/one-year-of-tinker/>) · 2026-10-15 · 仅原文
+
+**Waseem AlShikh**
+
+- [在一台 DGX Spark 上从零构建 30B 语言模型](<https://huggingface.co/blog/wassemgtk/building-a-30b-language-model-from-scratch-on-one>) · 2026-12-15 · 仅原文
+
+**Yuhang Zang**
+
+- [Qwen4 和 Inkling 2 的图片预处理为何影响目标定位](<https://huggingface.co/blog/yuhangzang/qwen4-vs-inkling2-image-processors>) · 2026-12-13 · 仅原文
 
 **苏剑林**
 
@@ -1232,6 +1260,7 @@
 **Hugging Face**
 
 - [Hugging Face Tokenizers 1.0 正式发布](<https://huggingface.co/blog/tokenizers-v1-release>) · 2026-12-16 · 仅原文
+- [Hugging Face 如何在低噪声虚拟机上找出 GPU 空闲时间](<https://huggingface.co/blog/huggingface/is-your-gpu-hungry-finding-idle-time-in-transforme>) · 2026-12-13 · 仅原文
 - [从 Amazon S3 向 Hugging Face Buckets 流式迁移大规模数据](<https://huggingface.co/blog/hf-s3ream>) · 2026-12-11 · 仅原文
 - [Hugging Face Hub 启用抗量子 SSH 密钥交换](<https://huggingface.co/blog/ssh-post-quantum>) · 2026-12-08 · 仅原文
 - [在 AWS Trainium3 上用 LTX-2.5 生成有声视频](<https://huggingface.co/blog/video-trainium3>) · 2026-11-27 · 仅原文
@@ -1262,6 +1291,10 @@
 
 - [在 RTX 4090 上用 LiteRT-LM 运行 Muse Glimmer 1.5 30B](<https://huggingface.co/blog/litert-community/muse-glimmer-1p5-in-litertlm>) · 2026-12-21 · 仅原文
 - [在 16 GB 和 24 GB 笔记本上运行量化 Qwen4-35B-A3B](<https://huggingface.co/blog/litert-community/qwen4-16gb-24gb-litertlm>) · 2026-12-15 · 仅原文
+
+**Lucas Ribeiro**
+
+- [把显存用作专家缓存，在 12 GB 显卡上运行 Gemma 4 26B-A4B](<https://huggingface.co/blog/Zaptrapper/gemma-4-26b-a4b-expert-cache-12gb>) · 2026-12-14 · 仅原文
 
 **Microsoft**
 
@@ -1313,8 +1346,13 @@
 - [用精确投票锁定减少并行自一致性推理的尾延迟](<https://huggingface.co/blog/geudrik/cutting-parallel-self-consistency-p90-tail-latency>) · 2026-12-21 · 仅原文
 - [在 4 KiB 直接 I/O 记录中紧凑存放 KV 前缀缓存](<https://huggingface.co/blog/geudrik/packing-small-kv-prefix-cache-planes-at-256-bytes>) · 2026-12-19 · 仅原文
 
+**Prabhat**
+
+- [让向量检索结果可复现：int16 向量、整数余弦和稳定的 Top-K](<https://huggingface.co/blog/prabhatkr/integer-vector-search>) · 2026-12-17 · 仅原文
+
 **Ridlo Abelian**
 
+- [排查 ModernBERT 在 ONNX 动态 INT8 量化后的表示退化](<https://huggingface.co/blog/ridloabelian/avoiding-modernbert-geglu-collapse-in-dynamic-int8>) · 2026-12-17 · 仅原文
 - [极低比特量化实测：35B MoE 权重卸载与小型端侧模型的取舍](<https://huggingface.co/blog/ridloabelian/extreme-quantization-reality-check-flash-offloaded>) · 2026-12-14 · 仅原文
 
 **RightNowAI**
@@ -1397,6 +1435,10 @@
 **Allen Institute for AI**
 
 - [科学家愿意把哪些研究工作交给 AI 智能体](<https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents>) · 2026-11-25 · 仅原文
+
+**Andreas**
+
+- [让十个 AI 模型用 Blender 做一辆三轮车，三角面越多就越好吗？](<https://huggingface.co/blog/azettl/i-asked-10-ai-models-to-build-a-rickshaw-do-more-t>) · 2026-12-26 · 仅原文
 
 **Anthropic**
 
@@ -1567,6 +1609,10 @@
 
 - [为 AI 智能体提供实时安全监督](<https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/>) · 2026-12-21 · 仅原文
 
+**Hamel Husain、Antaripa Saha**
+
+- [谎言、弥天大谎与 AI 基准测试](<https://hamel.dev/blog/posts/benchmarks/>) · 2026-12-17 · 仅原文
+
 **Hugging Face**
 
 - [Hugging Face 梳理 AI 评测生态中的专业知识、访问权与开放程度](<https://huggingface.co/blog/mapping-evaluation-ecosystem>) · 2026-12-17 · 仅原文
@@ -1583,6 +1629,10 @@
 **Javad Taghia**
 
 - [智能体共享记忆遭污染后，如何评测恢复效果](<https://huggingface.co/blog/javadtaghia/the-poison-is-in-your-agents-memory-now-what-bench>) · 2026-12-18 · 仅原文
+
+**Javad Taghia | PhD**
+
+- [独立复核：Sophontic 的 1.24 亿参数模型学到了几何推理吗？](<https://huggingface.co/blog/javadtaghia/does-sophontics-124m-geometric-reasoner-reason-an>) · 2026-12-13 · 仅原文
 
 **Joel Niklaus、Jonas Hertner**
 
@@ -1612,6 +1662,10 @@
 
 - [在 NeurIPS 嘈杂环境中测试 Cohere Transcribe 2](<https://huggingface.co/blog/LeagueLabs/stress-testing-cohere-transcribe-2-neurips>) · 2026-12-10 · 仅原文
 
+**Levent Bulut**
+
+- [Objective Projection 数据集导读：如何评估叙事中的情绪表达](<https://huggingface.co/blog/leventbulut/where-to-start-objective-projection-dataset>) · 2026-12-26 · 仅原文
+
 **Love Data**
 
 - [洛杉矶交通事故预测实验：道路特征能解释多少风险？](<https://huggingface.co/blog/lovedata83/road-data-crash-model>) · 2026-12-25 · 仅原文
@@ -1637,6 +1691,10 @@
 **Mistral AI**
 
 - [Mistral 将生成内容标记与检测引入产品](<https://mistral.ai/news/content-authenticity/>) · 2026-12-02 · 仅原文
+
+**Multiverse Computing**
+
+- [SPAL-EU：用十二种欧洲语言同时测量误拒和漏拒](<https://huggingface.co/blog/MultiverseComputingCAI/spal-eu>) · 2026-12-17 · 仅原文
 
 **Myned AI**
 
@@ -2035,6 +2093,8 @@
 
 **Qwen**
 
+- [Qwen Code Desktop v0.32.0 支持在会话中生成图表和查看源数据](<https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.32.0>) · 2026-12-26 · 仅原文
+- [Qwen Code 周报：网页预览点选改页面，PR 讨论边聊边看，内置视频生成](<https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-12-25/>) · 2026-12-25 · 官方中文版 · [原文](<https://qwenlm.github.io/qwen-code-docs/en/blog/updates/weekly-update-2026-12-25/>)
 - [Qwen Code Desktop v0.31.1 更新项目创建和会话搜索](<https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.31.1>) · 2026-12-24 · 仅原文
 - [Qwen Code v0.30.9 更新钉钉登录与托管智能体启动](<https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9>) · 2026-12-20 · 仅原文
 - [Qwen Code v0.30.8 新增 Java 嵌入式托管智能体支持](<https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8>) · 2026-12-19 · 仅原文
@@ -2146,6 +2206,7 @@
 
 **Eugene Yan**
 
+- [Eugene Yan 的 2026 年回顾：从亚马逊到 Anthropic](<https://eugeneyan.com/writing/2026-review>) · 2026-12-26 · 仅原文
 - [公开评测如何发挥作用、怎样失效，又该怎么改](<https://eugeneyan.com/writing/public-evals>) · 2026-11-19 · 仅原文
 
 **Google**

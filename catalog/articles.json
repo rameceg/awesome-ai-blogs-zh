@@ -1341,6 +1341,18 @@
     "added_on": "2026-12-25"
   },
   {
+    "article_id": "12462b613eed0ccd",
+    "company": "VIDRAFT_LAB",
+    "title": "Backpropagation-Free Challenge: Pretrain an LLM on CPU With EGNIUM",
+    "url": "https://huggingface.co/blog/FINAL-Bench/backpropagation-free-challenge-pretrain-an-llm-on",
+    "date": "2026-12-26",
+    "topic": "research",
+    "title_zh": "用 CPU 预训练语言模型：EGNIUM 无反向传播挑战",
+    "original_language": "en",
+    "description": "阅读主办方介绍的训练机制、数据提交规则与评测设计，了解这场挑战如何比较不同数据集的作用。",
+    "added_on": "2026-12-27"
+  },
+  {
     "article_id": "126e07cf0d684e03",
     "company": "Anthropic",
     "title": "Effective context engineering for AI agents",
@@ -4268,6 +4280,18 @@
       "Santosh Shankar"
     ],
     "added_on": "2026-12-18"
+  },
+  {
+    "article_id": "35a75cd4d3158323",
+    "company": "Qwen",
+    "title": "Release v0.32.0",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+    "date": "2026-12-26",
+    "topic": "engineering",
+    "title_zh": "Qwen Code v0.32.0 改从安装目录运行技能",
+    "original_language": "en",
+    "description": "查看 Serve 对技能路径和相对导入的兼容性变更，以及会话移交和工作区编辑更新。",
+    "added_on": "2026-12-27"
   },
   {
     "article_id": "35b22862b4a6296d",
@@ -9745,6 +9769,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "74f048ad2e11a362",
+    "company": "独立作者",
+    "title": "How should an AI agent pass user text to SQL? Bound parameters, tested on KoshaDB",
+    "url": "https://huggingface.co/blog/prabhatkr/bound-parameters-for-llm-sql",
+    "date": "2026-12-26",
+    "topic": "engineering",
+    "title_zh": "AI 智能体如何把用户输入安全地传给 SQL",
+    "original_language": "en",
+    "description": "通过 KoshaDB 工具调用示例，了解查询模板、参数绑定和数据库端校验各自承担的职责。",
+    "author": "Prabhat",
+    "added_on": "2026-12-27"
+  },
+  {
     "article_id": "74f0816ca7f55a71",
     "company": "NVIDIA",
     "title": "Enabling Real-Time AI for Scientific Instruments with GPU-Native Data Acquisition",
@@ -9755,6 +9792,19 @@
     "original_language": "en",
     "description": "从数据采集路径理解如何为高速仪器数据降低传输和处理延迟。",
     "added_on": "2026-11-20"
+  },
+  {
+    "article_id": "75029a5e9308bd4c",
+    "company": "Hugging Face",
+    "title": "Is your GPU hungry? Finding idle time in Transformers using noiseless VMs",
+    "url": "https://huggingface.co/blog/huggingface/is-your-gpu-hungry-finding-idle-time-in-transforme",
+    "date": "2026-12-13",
+    "topic": "infrastructure",
+    "title_zh": "Hugging Face 如何在低噪声虚拟机上找出 GPU 空闲时间",
+    "original_language": "en",
+    "description": "结合 Transformers 生成过程的时间线，了解基准环境、对照实验和停止条件检查对端到端延迟的影响。",
+    "author": "Tarek Ziadé",
+    "added_on": "2026-12-27"
   },
   {
     "article_id": "75125cf5ab0826b2",
@@ -10690,6 +10740,19 @@
     "topic": "engineering",
     "title_zh": "面向长时运行智能体的有效脚手架",
     "chinese_archived": true
+  },
+  {
+    "article_id": "7f90c2f4b37a4ab7",
+    "company": "独立作者",
+    "title": "Where to start with the Objective Projection dataset: a file map",
+    "url": "https://huggingface.co/blog/leventbulut/where-to-start-objective-projection-dataset",
+    "date": "2026-12-26",
+    "topic": "evaluation",
+    "title_zh": "Objective Projection 数据集导读：如何评估叙事中的情绪表达",
+    "original_language": "en",
+    "description": "了解 500 组英语和土耳其语场景如何呈现直述和细节描写，以及两种语言的标注差异。",
+    "author": "Levent Bulut",
+    "added_on": "2026-12-27"
   },
   {
     "article_id": "7fa4e21417336556",
@@ -11668,6 +11731,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "8a0a4d14e4965b5d",
+    "company": "EcoHash AI",
+    "title": "From 82% to 99%: train the model behind your agent with RL Training, step by step",
+    "url": "https://huggingface.co/blog/ecohash-ai/rl-training-for-your-agent",
+    "date": "2026-12-15",
+    "topic": "engineering",
+    "title_zh": "用强化学习训练处理退款任务的智能体",
+    "original_language": "en",
+    "description": "通过模拟客服环境理解奖励函数、工具选择和留出评测，并核对作者报告的任务完成率变化。",
+    "author": "EcoHash Dev Team",
+    "added_on": "2026-12-27"
+  },
+  {
     "article_id": "8a424d75a52656da",
     "company": "Anthropic",
     "title": "Teaching AI to build scientific models",
@@ -12051,6 +12127,19 @@
     "original_language": "en",
     "description": "介绍企业怎样从受控网络连接内部 MCP 服务器，并了解适用的部署边界。",
     "added_on": "2026-12-17"
+  },
+  {
+    "article_id": "8eb4e64f7ef5d78b",
+    "company": "独立作者",
+    "title": "Stretch-to-Grid vs. Pad-to-Grid: How Qwen4 and Inkling 2 Process Images (and Why It Breaks Grounding)",
+    "url": "https://huggingface.co/blog/yuhangzang/qwen4-vs-inkling2-image-processors",
+    "date": "2026-12-13",
+    "topic": "engineering",
+    "title_zh": "Qwen4 和 Inkling 2 的图片预处理为何影响目标定位",
+    "original_language": "en",
+    "description": "通过界面定位实验了解缩放、补边和图像网格如何改变像素坐标与模型输入的对应关系。",
+    "author": "Yuhang Zang",
+    "added_on": "2026-12-27"
   },
   {
     "article_id": "8ece5e32cabe185a",
@@ -13707,6 +13796,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "9f97fbc9a4a25608",
+    "company": "独立作者",
+    "title": "Avoiding ModernBERT GeGLU Collapse in Dynamic INT8 ONNX: 2.89x Faster CPU Embeddings for SEA-LION-600M",
+    "url": "https://huggingface.co/blog/ridloabelian/avoiding-modernbert-geglu-collapse-in-dynamic-int8",
+    "date": "2026-12-17",
+    "topic": "infrastructure",
+    "title_zh": "排查 ModernBERT 在 ONNX 动态 INT8 量化后的表示退化",
+    "original_language": "en",
+    "description": "以 SEA-LION-600M 为例，了解如何定位 GeGLU 量化误差，比较 CPU 嵌入速度与检索质量。",
+    "author": "Ridlo Abelian",
+    "added_on": "2026-12-27"
+  },
+  {
     "article_id": "9fa759b72385cdec",
     "company": "Anthropic",
     "title": "Harness design for long-running application development",
@@ -14051,6 +14153,25 @@
     "added_on": "2026-11-24"
   },
   {
+    "article_id": "a42ddbd5edf496d4",
+    "company": "独立作者",
+    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "url": "https://hamel.dev/blog/posts/benchmarks/",
+    "date": "2026-12-17",
+    "topic": "evaluation",
+    "title_zh": "谎言、弥天大谎与 AI 基准测试",
+    "original_language": "en",
+    "description": "Hamel Husain 和 Antaripa Saha 逐条复查 DeepSWE、OSWorld 等基准的运行记录，展示出题和评分方式如何影响模型排名。",
+    "author": [
+      "Hamel Husain",
+      "Antaripa Saha"
+    ],
+    "aliases": [
+      "https://hamel.dev/blog/posts/benchmarks/index.html"
+    ],
+    "added_on": "2026-12-27"
+  },
+  {
     "article_id": "a46dcc87c0033934",
     "company": "Kimi",
     "title": "QK-Clip：让 Muon 在 Scaleup 之路上更进一步",
@@ -14189,6 +14310,26 @@
     "original_language": "en",
     "description": "介绍如何保留搜索、地图与购物服务的历史记录，同时选择未来活动是否用于生成式 AI 训练。",
     "added_on": "2026-12-01"
+  },
+  {
+    "article_id": "a5e25765a45aebfd",
+    "company": "Multiverse Computing",
+    "title": "Introducing SPAL-EU: Measuring Both Refusal Errors in Twelve European Languages",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/spal-eu",
+    "date": "2026-12-17",
+    "topic": "evaluation",
+    "title_zh": "SPAL-EU：用十二种欧洲语言同时测量误拒和漏拒",
+    "original_language": "en",
+    "description": "通过同一主题下意图相反的成对请求，了解如何识别过度拒绝与不当响应。",
+    "author": [
+      "Avyav Kumar Singh",
+      "Alejo Lopez Avila",
+      "Jose Luis Cantarero",
+      "Carlos Moral",
+      "Jezabel Rodriguez Garcia",
+      "Antonio Tiene"
+    ],
+    "added_on": "2026-12-27"
   },
   {
     "article_id": "a60927c0fbd62649",
@@ -15120,6 +15261,20 @@
     "added_on": "2026-12-19"
   },
   {
+    "article_id": "aeb597513a53d413",
+    "company": "Qwen",
+    "title": "Qwen Code Weekly: Point-and-Click Page Edits, Side-by-Side PR Reviews, and Built-in Video Generation",
+    "url": "https://qwenlm.github.io/qwen-code-docs/en/blog/updates/weekly-update-2026-12-25/",
+    "date": "2026-12-25",
+    "topic": "products",
+    "title_zh": "Qwen Code 周报：网页预览点选改页面，PR 讨论边聊边看，内置视频生成",
+    "original_language": "en",
+    "description": "通过 v0.30.6 至 v0.31.1 的更新，了解如何在预览中点选网页元素、并排审查 PR 和记下跨会话产物。",
+    "chinese_url": "https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-12-25/",
+    "author": "Qwen Team",
+    "added_on": "2026-12-27"
+  },
+  {
     "article_id": "aef632472a5e3af7",
     "company": "IBM Research",
     "title": "Time-Series Models in the Streamhouse: A New Frontier and Use Cases",
@@ -15743,6 +15898,19 @@
     "chinese_archived": true
   },
   {
+    "article_id": "b467d8f24d8fdb08",
+    "company": "独立作者",
+    "title": "Integer vector search: int16 vectors, integer cosine, and top-k results that repeat exactly",
+    "url": "https://huggingface.co/blog/prabhatkr/integer-vector-search",
+    "date": "2026-12-17",
+    "topic": "infrastructure",
+    "title_zh": "让向量检索结果可复现：int16 向量、整数余弦和稳定的 Top-K",
+    "original_language": "en",
+    "description": "从浮点计算顺序引起的差异出发，了解整数相似度、并列排序及跨实现校验。",
+    "author": "Prabhat",
+    "added_on": "2026-12-27"
+  },
+  {
     "article_id": "b48fce1efd051872",
     "company": "OpenAI",
     "title": "Exploration Strategies in Deep Reinforcement Learning",
@@ -15877,6 +16045,19 @@
       "Thomas Wolf"
     ],
     "added_on": "2026-12-22"
+  },
+  {
+    "article_id": "b619f18634f21890",
+    "company": "ELEJOAI",
+    "title": "Wren-Translate: 70-Language On-Device Translation Beating 10× NLLB-3.3B — With 0-MB Hallucination Detection",
+    "url": "https://huggingface.co/blog/ELEJOAI/wren-translate-70-language-on-device-translation-b",
+    "date": "2026-12-16",
+    "topic": "research",
+    "title_zh": "Wren-Translate：在设备端运行的 70 语种翻译模型",
+    "original_language": "en",
+    "description": "了解团队如何权衡翻译模型的体积、延迟和质量，并查看作者提供的幻觉与漏译检测实验。",
+    "author": "x",
+    "added_on": "2026-12-27"
   },
   {
     "article_id": "b63be8ae138dbd99",
@@ -16632,6 +16813,22 @@
     "chinese_url": "https://api-docs.deepseek.com/zh-cn/news/news261017/"
   },
   {
+    "article_id": "c080c352dec22d40",
+    "company": "Myned AI",
+    "title": "Voice Pipes: Lightweight, real-time voice agents in Rust",
+    "url": "https://huggingface.co/blog/myned-ai/voice-pipes-lightweight-real-time-voice-agents",
+    "date": "2026-12-16",
+    "topic": "engineering",
+    "title_zh": "Voice Pipes：用 Rust 构建轻量实时语音智能体",
+    "original_language": "en",
+    "description": "了解流式语音管线如何衔接识别、模型推理、语音合成和用户打断，并衡量时延。",
+    "author": [
+      "Antonios Makro",
+      "Goran Jakovljevic"
+    ],
+    "added_on": "2026-12-27"
+  },
+  {
     "article_id": "c0c57f6011b7b19b",
     "company": "GitHub",
     "title": "What if your data analytics agent can learn in between requests?",
@@ -16736,6 +16933,19 @@
     "description": "解释 Shell、文件系统、数据库和网络如何组成执行环境。",
     "chinese_archived": true,
     "chinese_url": "https://openai.com/zh-Hans-CN/index/equip-responses-api-computer-environment/"
+  },
+  {
+    "article_id": "c2711070df4359e6",
+    "company": "EcoHash AI",
+    "title": "Teach a model your rules in two minutes: a Custom Training Job, step by step",
+    "url": "https://huggingface.co/blog/ecohash-ai/custom-training-job-step-by-step",
+    "date": "2026-12-16",
+    "topic": "engineering",
+    "title_zh": "用自定义训练任务教模型遵守工单分派规则",
+    "original_language": "en",
+    "description": "以客服工单分类为例，跟随作者构造训练集、留出测试集和运行多机训练。",
+    "author": "EcoHash Dev Team",
+    "added_on": "2026-12-27"
   },
   {
     "article_id": "c2a0fedb701487e4",
@@ -17646,6 +17856,19 @@
     "added_on": "2026-12-18"
   },
   {
+    "article_id": "cad3784cd8a41011",
+    "company": "独立作者",
+    "title": "Treating VRAM as an expert cache: Gemma 4 26B-A4B on a 12 GB GPU",
+    "url": "https://huggingface.co/blog/Zaptrapper/gemma-4-26b-a4b-expert-cache-12gb",
+    "date": "2026-12-14",
+    "topic": "infrastructure",
+    "title_zh": "把显存用作专家缓存，在 12 GB 显卡上运行 Gemma 4 26B-A4B",
+    "original_language": "en",
+    "description": "作者比较七类推理负载的缓存命中率和速度，并列出显存之外的内存开销。",
+    "author": "Lucas Ribeiro",
+    "added_on": "2026-12-27"
+  },
+  {
     "article_id": "cad960d3755d9e18",
     "company": "Apple",
     "title": "ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context",
@@ -17946,6 +18169,19 @@
     "description": "梳理多方转写、LLM 评估、合成数据与实际语音场景的质量研究。",
     "author": "Apoorv Agarwal",
     "added_on": "2026-12-23"
+  },
+  {
+    "article_id": "cd7e939efe951b0f",
+    "company": "独立作者",
+    "title": "2026 Year in Review",
+    "url": "https://eugeneyan.com/writing/2026-review",
+    "date": "2026-12-26",
+    "topic": "perspectives",
+    "title_zh": "Eugene Yan 的 2026 年回顾：从亚马逊到 Anthropic",
+    "original_language": "en",
+    "description": "在这篇工作与生活回顾中，作者谈到加入 Anthropic 的缘由，以及他如何通过评测和对话记录研究模型可靠性。",
+    "author": "Eugene Yan",
+    "added_on": "2026-12-27"
   },
   {
     "article_id": "cd87ee94e4fbf958",
@@ -19060,6 +19296,19 @@
     "added_on": "2026-12-12"
   },
   {
+    "article_id": "d960f4a5a8b82494",
+    "company": "独立作者",
+    "title": "I asked 10 AI models to build a rickshaw. Do more triangles win?",
+    "url": "https://huggingface.co/blog/azettl/i-asked-10-ai-models-to-build-a-rickshaw-do-more-t",
+    "date": "2026-12-26",
+    "topic": "evaluation",
+    "title_zh": "让十个 AI 模型用 Blender 做一辆三轮车，三角面越多就越好吗？",
+    "original_language": "en",
+    "description": "在相同提示和时间限制下，作者比较三维资产的画面、渲染耗时和真实游戏场景中的可用性。",
+    "author": "Andreas",
+    "added_on": "2026-12-27"
+  },
+  {
     "article_id": "d9654f4e911fb538",
     "company": "Kimi",
     "title": "Muon 优化器指南：快速上手与关键细节",
@@ -19910,6 +20159,23 @@
     "added_on": "2026-12-12"
   },
   {
+    "article_id": "e4dad998539baaf2",
+    "company": "Polygl0t",
+    "title": "Tucano Trem3ndous: Even Better Open Source LLMs for Portuguese",
+    "url": "https://huggingface.co/blog/Polygl0t/tucano3",
+    "date": "2026-12-16",
+    "topic": "research",
+    "title_zh": "Tucano 3：面向葡萄牙语的开源大模型系列",
+    "original_language": "en",
+    "description": "查看葡萄牙语模型的训练方案、开放资源和在巴西考试、常识与指令遵循任务上的评测。",
+    "author": [
+      "Nicholas Kluge Corrêa",
+      "Anna Höpfner",
+      "Aniket Sen"
+    ],
+    "added_on": "2026-12-27"
+  },
+  {
     "article_id": "e51626a89019671c",
     "company": "Anthropic",
     "title": "SSH sessions in Claude Desktop are now generally available",
@@ -20158,6 +20424,32 @@
       "Eugene Ie"
     ],
     "added_on": "2026-12-05"
+  },
+  {
+    "article_id": "e75a8b611032119d",
+    "company": "独立作者",
+    "title": "Building a 30B language model from scratch on one DGX Spark",
+    "url": "https://huggingface.co/blog/wassemgtk/building-a-30b-language-model-from-scratch-on-one",
+    "date": "2026-12-15",
+    "topic": "engineering",
+    "title_zh": "在一台 DGX Spark 上从零构建 30B 语言模型",
+    "original_language": "en",
+    "description": "作者记录了从小规模架构筛选到随机初始化训练、能力蒸馏和模型合并扩容的完整过程。",
+    "author": "Waseem AlShikh",
+    "added_on": "2026-12-27"
+  },
+  {
+    "article_id": "e760ef19eaa3cdc9",
+    "company": "独立作者",
+    "title": "Does Sophontic's 124M \"Geometric Reasoner\" Reason? An Independent Check",
+    "url": "https://huggingface.co/blog/javadtaghia/does-sophontics-124m-geometric-reasoner-reason-an",
+    "date": "2026-12-13",
+    "topic": "evaluation",
+    "title_zh": "独立复核：Sophontic 的 1.24 亿参数模型学到了几何推理吗？",
+    "original_language": "en",
+    "description": "作者复现公开得分，再用简单规则、对照模型和新任务检验基准究竟测到了什么。",
+    "author": "Javad Taghia | PhD",
+    "added_on": "2026-12-27"
   },
   {
     "article_id": "e770cc6a0f63aaa2",
@@ -21552,6 +21844,18 @@
     "author": "苏剑林",
     "description": "把 GDN2 的稳定性约束直接纳入参数化，比较让修正向量留在椭球内的几种构造。",
     "added_on": "2026-12-12"
+  },
+  {
+    "article_id": "f807ea11919ebf4a",
+    "company": "Qwen",
+    "title": "Qwen Code Desktop v0.32.0",
+    "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.32.0",
+    "date": "2026-12-26",
+    "topic": "products",
+    "title_zh": "Qwen Code Desktop v0.32.0 支持在会话中生成图表和查看源数据",
+    "original_language": "en",
+    "description": "查看选中表格行绘图、将图表数据带回输入框以及统一查看文件变更的桌面端更新。",
+    "added_on": "2026-12-27"
   },
   {
     "article_id": "f843b0f280eba45d",

@@ -1,12 +1,37 @@
 # 近 7 天新增
 
-<!-- recent-as-of: 2026-12-26 -->
+<!-- recent-as-of: 2026-12-27 -->
 
 [查看完整目录](../README.md#按主题阅读)
 
-**2026-12-20 至 2026-12-26（北京时间）** · **新增 260 篇**
+**2026-12-21 至 2026-12-27（北京时间）** · **新增 246 篇**
 
 按首次收录日期倒序，含近期补录的旧文，不含建库时批量导入的存量文章。目录每日滚动更新。
+
+## 2026-12-27
+
+- [Qwen Code Desktop v0.32.0 支持在会话中生成图表和查看源数据](<https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.32.0>) · Qwen · 产品与应用 · 首发 2026-12-26 · 仅原文
+- [让十个 AI 模型用 Blender 做一辆三轮车，三角面越多就越好吗？](<https://huggingface.co/blog/azettl/i-asked-10-ai-models-to-build-a-rickshaw-do-more-t>) · Andreas · 评测与安全 · 首发 2026-12-26 · 仅原文
+- [Eugene Yan 的 2026 年回顾：从亚马逊到 Anthropic](<https://eugeneyan.com/writing/2026-review>) · Eugene Yan · 独立观点 · 首发 2026-12-26 · 仅原文
+- [Objective Projection 数据集导读：如何评估叙事中的情绪表达](<https://huggingface.co/blog/leventbulut/where-to-start-objective-projection-dataset>) · Levent Bulut · 评测与安全 · 首发 2026-12-26 · 仅原文
+- [AI 智能体如何把用户输入安全地传给 SQL](<https://huggingface.co/blog/prabhatkr/bound-parameters-for-llm-sql>) · Prabhat · 工程实践 · 首发 2026-12-26 · 仅原文
+- [Qwen Code v0.32.0 改从安装目录运行技能](<https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0>) · Qwen · 工程实践 · 首发 2026-12-26 · 仅原文
+- [用 CPU 预训练语言模型：EGNIUM 无反向传播挑战](<https://huggingface.co/blog/FINAL-Bench/backpropagation-free-challenge-pretrain-an-llm-on>) · VIDRAFT_LAB · 模型与研究 · 首发 2026-12-26 · 仅原文
+- [Qwen Code 周报：网页预览点选改页面，PR 讨论边聊边看，内置视频生成](<https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-12-25/>) · Qwen · 产品与应用 · 首发 2026-12-25 · 官方中文版 · [原文](<https://qwenlm.github.io/qwen-code-docs/en/blog/updates/weekly-update-2026-12-25/>)
+- [让向量检索结果可复现：int16 向量、整数余弦和稳定的 Top-K](<https://huggingface.co/blog/prabhatkr/integer-vector-search>) · Prabhat · 基础设施 · 首发 2026-12-17 · 仅原文
+- [SPAL-EU：用十二种欧洲语言同时测量误拒和漏拒](<https://huggingface.co/blog/MultiverseComputingCAI/spal-eu>) · Multiverse Computing · 评测与安全 · 首发 2026-12-17 · 仅原文
+- [谎言、弥天大谎与 AI 基准测试](<https://hamel.dev/blog/posts/benchmarks/>) · Hamel Husain、Antaripa Saha · 评测与安全 · 首发 2026-12-17 · 仅原文
+- [排查 ModernBERT 在 ONNX 动态 INT8 量化后的表示退化](<https://huggingface.co/blog/ridloabelian/avoiding-modernbert-geglu-collapse-in-dynamic-int8>) · Ridlo Abelian · 基础设施 · 首发 2026-12-17 · 仅原文
+- [Tucano 3：面向葡萄牙语的开源大模型系列](<https://huggingface.co/blog/Polygl0t/tucano3>) · Polygl0t · 模型与研究 · 首发 2026-12-16 · 仅原文
+- [用自定义训练任务教模型遵守工单分派规则](<https://huggingface.co/blog/ecohash-ai/custom-training-job-step-by-step>) · EcoHash AI · 工程实践 · 首发 2026-12-16 · 仅原文
+- [Voice Pipes：用 Rust 构建轻量实时语音智能体](<https://huggingface.co/blog/myned-ai/voice-pipes-lightweight-real-time-voice-agents>) · Myned AI · 工程实践 · 首发 2026-12-16 · 仅原文
+- [Wren-Translate：在设备端运行的 70 语种翻译模型](<https://huggingface.co/blog/ELEJOAI/wren-translate-70-language-on-device-translation-b>) · ELEJOAI · 模型与研究 · 首发 2026-12-16 · 仅原文
+- [在一台 DGX Spark 上从零构建 30B 语言模型](<https://huggingface.co/blog/wassemgtk/building-a-30b-language-model-from-scratch-on-one>) · Waseem AlShikh · 工程实践 · 首发 2026-12-15 · 仅原文
+- [用强化学习训练处理退款任务的智能体](<https://huggingface.co/blog/ecohash-ai/rl-training-for-your-agent>) · EcoHash AI · 工程实践 · 首发 2026-12-15 · 仅原文
+- [把显存用作专家缓存，在 12 GB 显卡上运行 Gemma 4 26B-A4B](<https://huggingface.co/blog/Zaptrapper/gemma-4-26b-a4b-expert-cache-12gb>) · Lucas Ribeiro · 基础设施 · 首发 2026-12-14 · 仅原文
+- [独立复核：Sophontic 的 1.24 亿参数模型学到了几何推理吗？](<https://huggingface.co/blog/javadtaghia/does-sophontics-124m-geometric-reasoner-reason-an>) · Javad Taghia | PhD · 评测与安全 · 首发 2026-12-13 · 仅原文
+- [Qwen4 和 Inkling 2 的图片预处理为何影响目标定位](<https://huggingface.co/blog/yuhangzang/qwen4-vs-inkling2-image-processors>) · Yuhang Zang · 工程实践 · 首发 2026-12-13 · 仅原文
+- [Hugging Face 如何在低噪声虚拟机上找出 GPU 空闲时间](<https://huggingface.co/blog/huggingface/is-your-gpu-hungry-finding-idle-time-in-transforme>) · Hugging Face · 基础设施 · 首发 2026-12-13 · 仅原文
 
 ## 2026-12-26
 
@@ -249,42 +274,3 @@
 - [Claude Cowork 产品指南](<https://claude.com/resources/guides/claude-cowork-product-guide>) · Anthropic · 产品与应用 · 仅原文
 - [构建有效 AI 智能体的架构模式与实施框架](<https://claude.com/resources/guides/building-effective-ai-agents>) · Anthropic · 工程实践 · 仅原文
 - [在组织中规模化采用智能体编程](<https://claude.com/resources/guides/scaling-agentic-coding-across-your-organization>) · Anthropic · 工程实践 · 仅原文
-
-## 2026-12-20
-
-- [SIAN 为桌面屏幕理解设计小型视觉编码器](<https://huggingface.co/blog/OSAILABS/simple-image-attention-network>) · OSAILABS · 模型与研究 · 首发 2026-12-19 · 仅原文
-- [LangChain 总结持续运行智能体的设计模式](<https://www.langchain.com/blog/patterns-for-building-persistent-agents>) · LangChain · 工程实践 · 首发 2026-12-19 · 仅原文
-- [作者分享在浏览器中搭建 1996 年香港办公室场景的经验](<https://huggingface.co/blog/ArtelTaleb/prank-agency-hong-kong-96-browser-escape-game>) · Artel3D · 工程实践 · 首发 2026-12-19 · 仅原文
-- [作者检验 Qwen4 能否利用 DeepSeek 的 n-gram 表](<https://huggingface.co/blog/Vardaan97/qwen4-reads-deepseek-engram>) · Aggarwal · 模型与研究 · 首发 2026-12-19 · 仅原文
-- [Qwen Code v0.30.8 新增 Java 嵌入式托管智能体支持](<https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8>) · Qwen · 产品与应用 · 首发 2026-12-19 · 仅原文
-- [作者用机理可解释性方法分析源码可读的聊天程序](<https://huggingface.co/blog/ambi-smiles/mechanistic-interpretability-of-a-chatbot-that-is>) · Ambivalence · 模型与研究 · 首发 2026-12-19 · 仅原文
-- [用 NusaStack 和 MLX 在 Apple Silicon 本地运行东南亚语言模型](<https://huggingface.co/blog/ridloabelian/running-indonesian-sea-llms-locally-on-apple-silic>) · Ridlo Abelian · 工程实践 · 首发 2026-12-19 · 仅原文
-- [在 4 KiB 直接 I/O 记录中紧凑存放 KV 前缀缓存](<https://huggingface.co/blog/geudrik/packing-small-kv-prefix-cache-planes-at-256-bytes>) · Pat、Pierre Lamy · 基础设施 · 首发 2026-12-19 · 仅原文
-- [Claude API 能读取 MCP 连接器返回的图像](<https://claude.com/changelog/mcp-tool-images-on-the-messages-api>) · Anthropic · 工程实践 · 首发 2026-12-18 · 仅原文
-- [Anthropic 扩大对 AI 研发任务的安全限制](<https://www.anthropic.com/news/expanding-safeguards-ai-research>) · Anthropic · 评测与安全 · 首发 2026-12-18 · 仅原文
-- [vLLM 比较不同 NVIDIA GPU 上的强化学习输出一致性](<https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41>) · vLLM · 基础设施 · 首发 2026-12-18 · 仅原文
-- [Claude Personal Finance 增加隐私模式](<https://claude.com/changelog/personal-finance-privacy-mode>) · Anthropic · 产品与应用 · 首发 2026-12-18 · 仅原文
-- [比较客服智能体跨会话接续未处理工单的记忆 API](<https://huggingface.co/blog/MemTensor/memory-apis-for-support-bots-picking-up-unresolved>) · MemTensor · 工程实践 · 首发 2026-12-18 · 仅原文
-- [RightNowAI 讨论自托管 vLLM 后的 GPU 算子调优](<https://huggingface.co/blog/RightNowAI/self-host-vllm-then-optimize-kernels>) · RightNowAI · 基础设施 · 首发 2026-12-18 · 仅原文
-- [在 Dell Enterprise Hub 中组合 Nemotron Decision 和 Inkling 2 Mini](<https://huggingface.co/blog/balaatdell/nemotron-decision-inkling-2-mini-with-deh>) · Dell · 工程实践 · 首发 2026-12-18 · 仅原文
-- [作者实验用更紧凑的天城文字符编码减少字节开销](<https://huggingface.co/blog/prabhatkr/devanagari-one-octet-per-letter>) · Prabhat · 模型与研究 · 首发 2026-12-18 · 仅原文
-- [由 MCP 服务器提供的 Claude 技能正式开放](<https://claude.com/changelog/skills-from-mcp-servers-are-generally-available>) · Anthropic · 工程实践 · 首发 2026-12-18 · 仅原文
-- [一家小型财富管理公司如何用好 ChatGPT、Codex 和 dot](<https://openai.com/zh-Hans-CN/business/customer-stories/abundance-wealth-counselors/>) · OpenAI · 产品与应用 · 首发 2026-12-18 · 官方中文版 · [原文](<https://openai.com/business/customer-stories/abundance-wealth-counselors/>)
-- [Claude 连接器支持传输文件](<https://claude.com/changelog/files-now-work-with-connectors>) · Anthropic · 工程实践 · 首发 2026-12-18 · 仅原文
-- [Microsoft Foundry 项目 API 支持关闭预览功能](<https://devblogs.microsoft.com/foundry/disable-preview-features-on-the-foundry-project-api/>) · Microsoft · 产品与应用 · 首发 2026-12-18 · 仅原文
-- [Microsoft 讨论怎样从 AI 试点走向生产应用](<https://devblogs.microsoft.com/microsoft-frontier-company-engineering/transformation-capacity-ai-pilot-to-production/>) · Kevin Shatzkamer · 独立观点 · 首发 2026-12-17 · 仅原文
-- [.NET 11 的 AI 开发能力更新](<https://devblogs.microsoft.com/dotnet/whats-new-for-ai-dotnet-11/>) · Microsoft · 工程实践 · 首发 2026-12-17 · 仅原文
-- [Qwen Code 周报：PR 管理与修复更方便，多个会话集中查看](<https://qwenlm.github.io/qwen-code-docs/zh/blog/updates/weekly-update-2026-12-17/>) · Qwen · 产品与应用 · 首发 2026-12-17 · 官方中文版 · [原文](<https://qwenlm.github.io/qwen-code-docs/en/blog/updates/weekly-update-2026-12-17/>)
-- [Microsoft Web IQ 为模型提供网络检索上下文](<https://devblogs.microsoft.com/webiq/what-is-microsoft-web-iq/>) · Microsoft · 工程实践 · 首发 2026-12-16 · 仅原文
-- [Windows Performance Analyzer 推出 WPA MCP](<https://devblogs.microsoft.com/performance-diagnostics/wpa-mcp/>) · Microsoft · 工程实践 · 首发 2026-12-09 · 仅原文
-- [Microsoft 把 Aspire 开发技能组织为智能体插件](<https://devblogs.microsoft.com/aspire/aspire-agent-skills-plugins/>) · Microsoft · 工程实践 · 首发 2026-12-09 · 仅原文
-- [Windows Intelligent Terminal 更新智能体、会话与 Shell 体验](<https://devblogs.microsoft.com/commandline/intelligent-terminal-v0-3-33-quality-improvements-across-agents-sidebar-and-sessions/>) · Microsoft · 产品与应用 · 首发 2026-12-02 · 仅原文
-- [Microsoft 评测不一致的文档是否影响编程智能体](<https://developer.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/>) · Microsoft · 评测与安全 · 首发 2026-11-25 · 仅原文
-- [Microsoft 评测编程智能体使用非 REST API 的表现](<https://developer.microsoft.com/blog/do-ai-coding-agents-struggle-with-non-rest-apis/>) · Microsoft · 评测与安全 · 首发 2026-11-23 · 仅原文
-- [Windows ML 用基于 MLIR 的方案扩展本地推理](<https://devblogs.microsoft.com/foundry-on-windows/winml-cgc/>) · Microsoft · 基础设施 · 首发 2026-11-20 · 仅原文
-- [Azure Cosmos DB 用 Microsoft-Embedding-1 支持向量生成](<https://devblogs.microsoft.com/cosmosdb/microsoft-embedding-one/>) · Microsoft · 工程实践 · 首发 2026-11-17 · 仅原文
-- [Azure Cosmos DB 更新开发和智能体集成工具](<https://devblogs.microsoft.com/cosmosdb/azure-cosmos-db-ai-agent-developer-tools/>) · Microsoft · 工程实践 · 首发 2026-11-17 · 仅原文
-- [Microsoft 发布 Aion 1.0 Instruct 本地模型并扩展 GPU 支持](<https://devblogs.microsoft.com/foundry-on-windows/aion-instruct-local-ai-windows-gpu/>) · Microsoft · 模型与研究 · 首发 2026-11-13 · 仅原文
-- [Copilot CLI 为 Microsoft C++ 语言服务器自动配置 MSBuild](<https://devblogs.microsoft.com/cppblog/automatic-msbuild-configuration-for-the-microsoft-c-language-server-in-copilot-cli/>) · Microsoft · 工程实践 · 首发 2026-11-10 · 仅原文
-- [Microsoft 评测编程智能体对语义版本号的理解](<https://developer.microsoft.com/blog/do-ai-coding-agents-care-about-semver/>) · Microsoft · 评测与安全 · 首发 2026-11-09 · 仅原文
-- [从智能体运行轨迹中发现开发者接口的问题](<https://developer.microsoft.com/blog/your-best-ax-fixes-are-hiding-in-agent-trajectories/>) · Microsoft · 工程实践 · 首发 2026-11-05 · 仅原文
